@@ -68,3 +68,6 @@ __pycache__/
 
 # video de portada: la web lo necesita
 !media/hero.mp4
+
+# respaldos locales
+_respaldo/
