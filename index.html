@@ -480,7 +480,7 @@ document.querySelectorAll('.revela').forEach((el,i)=>{ el.style.transitionDelay=
  b.addEventListener('click',()=>{const js=[...document.querySelectorAll('.juegos a.juego')].map(a=>a.href);if(!js.length)return;
   let u;do{u=js[Math.floor(Math.random()*js.length)]}while(js.length>1&&u===ultimo);ultimo=u;
   b.classList.remove('tira');void b.offsetWidth;b.classList.add('tira');
-  window.open(u,'_blank','noopener')});})();
+  const url=new URL(u);url.searchParams.set('desde','harbol');setTimeout(()=>{location.href=url.href},350)});})();
 </script>
 </body>
 </html>
