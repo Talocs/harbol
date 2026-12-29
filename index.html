@@ -116,7 +116,11 @@ h2 em{font-style:italic}
 .paso p{color:var(--gris)}
 
 /* ---------- interactivo 2027 ---------- */
-.interactivo{position:relative;overflow:hidden;border-top:1px solid var(--linea)}
+.interactivo{position:relative;overflow:hidden;border-top:1px solid var(--linea);margin-top:clamp(90px,11vw,150px);padding-top:clamp(80px,10vw,140px)}
+.etiqueta{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--rojo);font-weight:600}
+.subtitulo{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.8vw,54px);line-height:1.05;margin-top:10px}
+.subtitulo em{font-style:italic}
+.bajada{color:var(--gris);margin-top:10px;max-width:52ch}
 .interactivo::before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-300px;background:radial-gradient(circle,rgba(224,71,63,.16),transparent 60%);pointer-events:none}
 .interactivo::after{content:"";position:absolute;width:800px;height:800px;left:-320px;bottom:-320px;background:radial-gradient(circle,rgba(36,64,106,.35),transparent 60%);pointer-events:none}
 .interactivo .envoltura{position:relative;z-index:1}
@@ -216,9 +220,8 @@ h2 em{font-style:italic}
     <a href="#inicio" aria-label="Hárbol Audiovisual, inicio"><img src="img/logo-claro.png" alt="Hárbol Audiovisual"></a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menú</button>
     <ul id="menu">
-      <li><a href="#trabajo">Nuestros videos</a></li>
+      <li><a href="#trabajo">Nuestro trabajo</a></li>
       <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#interactivo">Interactivo</a></li>
       <li><a href="#nosotros">Nosotros</a></li>
       <li><a href="#contacto" class="cta">Hablemos</a></li>
     </ul>
@@ -253,9 +256,10 @@ h2 em{font-style:italic}
 <section id="trabajo">
   <div class="envoltura">
     <div class="cabecera">
-      <div class="revela"><span class="numero">01</span><h2>Nuestros <em>videos</em></h2></div>
-      <p class="revela">Spots, contenido para redes, cursos virtuales, piezas institucionales y moda. Cada proyecto empieza con una conversación y termina en una historia lista para su público.</p>
+      <div class="revela"><span class="numero">01</span><h2>Nuestro <em>trabajo</em></h2></div>
+      <p class="revela">Videos para marcas, instituciones y cursos virtuales, y experiencias interactivas que se juegan en el navegador. Cada proyecto empieza con una conversación y termina en una historia lista para su público.</p>
     </div>
+    <div class="revela" style="margin-bottom:30px"><span class="etiqueta">Videos</span><h3 class="subtitulo">Nuestros <em>videos</em></h3><p class="bajada">Spots, contenido para redes, cursos virtuales, piezas institucionales y moda.</p></div>
     <div class="filtros revela" id="filtros">
       <button class="activo" data-f="todo">Todo</button>
       <button data-f="publicidad">Publicidad</button>
@@ -265,6 +269,39 @@ h2 em{font-style:italic}
     </div>
     <div class="rejilla" id="rejilla"></div>
     <div class="mas"><a href="https://vimeo.com/harbolav" target="_blank" rel="noopener">Todo el archivo en Vimeo</a></div>
+  </div>
+  <div class="interactivo" id="interactivo">
+  <div class="envoltura">
+    <div class="cabecera">
+      <div class="revela"><div class="sello"><i></i>Nueva línea · 2027</div><span class="etiqueta">Interactivo</span><h3 class="subtitulo">Historias que <em>se juegan</em></h3></div>
+      <p class="revela">Llevamos el oficio audiovisual al terreno interactivo: videojuegos y aplicaciones que corren en el navegador, sin instalar nada, listos para compartir por web, redes o un código QR. Cada uno con concepto, identidad visual y un público concreto.</p>
+    </div>
+    <div class="lineas">
+      <div class="linea revela"><h4>Videojuegos a medida</h4><p>Para marcas, bandas y lanzamientos, con su propio motor y su propia estética.</p></div>
+      <div class="linea revela"><h4>Activaciones jugables</h4><p>Experiencias para eventos y ferias que el público juega en el momento.</p></div>
+      <div class="linea revela"><h4>Juegos de espera</h4><p>Para restaurantes y locales: se abren desde un QR en la mesa.</p></div>
+      <div class="linea revela"><h4>Aplicaciones web</h4><p>Programas interactivos de eventos y herramientas a la medida de cada proyecto.</p></div>
+    </div>
+    <div class="juegos">
+      <a class="juego revela" href="https://talocs.github.io/portafolio/juegos/gdm/kart.html" target="_blank" rel="noopener">
+        <div class="marco"><img src="img/juegos/gdm-kart.jpg" alt="GDM Kart" loading="lazy"></div>
+        <div class="cuerpo"><span class="genero">Carreras 3D · Gente de Marte</span><h3>GDM Kart</h3><p>Karts por locaciones reales del Perú: de la Playa Los Yuyos a Huacachina, el Pastoruri y el Misti.</p><span class="jugar">Jugar</span></div>
+      </a>
+      <a class="juego revela" href="https://talocs.github.io/portafolio/juegos/gdm/orbita-cero.html" target="_blank" rel="noopener">
+        <div class="marco"><img src="img/juegos/orbita-cero.jpg" alt="Órbita Cero" loading="lazy"></div>
+        <div class="cuerpo"><span class="genero">Combate 3D · Gente de Marte</span><h3>Órbita Cero</h3><p>Duelo de robots sobre una arena que se desmorona. Si tu robot cae, el piloto sigue a pie.</p><span class="jugar">Jugar</span></div>
+      </a>
+      <a class="juego revela" href="https://talocs.github.io/mutant-geisha/" target="_blank" rel="noopener">
+        <div class="marco"><img src="img/juegos/mutant-geisha.jpg" alt="Mutant Geisha" loading="lazy"></div>
+        <div class="cuerpo"><span class="genero">Beat 'em up pixel art · Mutant Geisha</span><h3>Mutant Geisha</h3><p>Peleas callejeras con los integrantes de la banda, inspiradas en criaturas del folclor japonés.</p><span class="jugar">Jugar</span></div>
+      </a>
+      <a class="juego revela" href="https://talocs.github.io/portafolio/juegos/vaquero-jurasico/" target="_blank" rel="noopener">
+        <div class="marco"><img src="img/juegos/vaquero-jurasico.jpg" alt="Vaquero Jurásico" loading="lazy"></div>
+        <div class="cuerpo"><span class="genero">Acción pixel art · Vate</span><h3>Vaquero Jurásico</h3><p>Un vaquero de poncho y chullo que monta cuatro dinosaurios, cada uno con su forma de jugar.</p><span class="jugar">Jugar</span></div>
+      </a>
+    </div>
+    <p class="nota revela">Todos se juegan ahora mismo en el navegador. Más detalle en el <a href="https://talocs.github.io/portafolio/" target="_blank" rel="noopener">portafolio de experiencias jugables</a>.</p>
+  </div>
   </div>
 </section>
 
@@ -298,44 +335,11 @@ h2 em{font-style:italic}
   </div>
 </section>
 
-<section class="interactivo" id="interactivo">
-  <div class="envoltura">
-    <div class="cabecera">
-      <div class="revela"><div class="sello"><i></i>Nueva línea · 2027</div><span class="numero" style="display:block">04</span><h2>Historias que <em>se juegan</em></h2></div>
-      <p class="revela">Llevamos el oficio audiovisual al terreno interactivo: videojuegos y aplicaciones que corren en el navegador, sin instalar nada, listos para compartir por web, redes o un código QR. Cada uno con concepto, identidad visual y un público concreto.</p>
-    </div>
-    <div class="lineas">
-      <div class="linea revela"><h4>Videojuegos a medida</h4><p>Para marcas, bandas y lanzamientos, con su propio motor y su propia estética.</p></div>
-      <div class="linea revela"><h4>Activaciones jugables</h4><p>Experiencias para eventos y ferias que el público juega en el momento.</p></div>
-      <div class="linea revela"><h4>Juegos de espera</h4><p>Para restaurantes y locales: se abren desde un QR en la mesa.</p></div>
-      <div class="linea revela"><h4>Aplicaciones web</h4><p>Programas interactivos de eventos y herramientas a la medida de cada proyecto.</p></div>
-    </div>
-    <div class="juegos">
-      <a class="juego revela" href="https://talocs.github.io/portafolio/juegos/gdm/kart.html" target="_blank" rel="noopener">
-        <div class="marco"><img src="img/juegos/gdm-kart.jpg" alt="GDM Kart" loading="lazy"></div>
-        <div class="cuerpo"><span class="genero">Carreras 3D · Gente de Marte</span><h3>GDM Kart</h3><p>Karts por locaciones reales del Perú: de la Playa Los Yuyos a Huacachina, el Pastoruri y el Misti.</p><span class="jugar">Jugar</span></div>
-      </a>
-      <a class="juego revela" href="https://talocs.github.io/portafolio/juegos/gdm/orbita-cero.html" target="_blank" rel="noopener">
-        <div class="marco"><img src="img/juegos/orbita-cero.jpg" alt="Órbita Cero" loading="lazy"></div>
-        <div class="cuerpo"><span class="genero">Combate 3D · Gente de Marte</span><h3>Órbita Cero</h3><p>Duelo de robots sobre una arena que se desmorona. Si tu robot cae, el piloto sigue a pie.</p><span class="jugar">Jugar</span></div>
-      </a>
-      <a class="juego revela" href="https://talocs.github.io/mutant-geisha/" target="_blank" rel="noopener">
-        <div class="marco"><img src="img/juegos/mutant-geisha.jpg" alt="Mutant Geisha" loading="lazy"></div>
-        <div class="cuerpo"><span class="genero">Beat 'em up pixel art · Mutant Geisha</span><h3>Mutant Geisha</h3><p>Peleas callejeras con los integrantes de la banda, inspiradas en criaturas del folclor japonés.</p><span class="jugar">Jugar</span></div>
-      </a>
-      <a class="juego revela" href="https://talocs.github.io/portafolio/juegos/vaquero-jurasico/" target="_blank" rel="noopener">
-        <div class="marco"><img src="img/juegos/vaquero-jurasico.jpg" alt="Vaquero Jurásico" loading="lazy"></div>
-        <div class="cuerpo"><span class="genero">Acción pixel art · Vate</span><h3>Vaquero Jurásico</h3><p>Un vaquero de poncho y chullo que monta cuatro dinosaurios, cada uno con su forma de jugar.</p><span class="jugar">Jugar</span></div>
-      </a>
-    </div>
-    <p class="nota revela">Todos se juegan ahora mismo en el navegador. Más detalle en el <a href="https://talocs.github.io/portafolio/" target="_blank" rel="noopener">portafolio de experiencias jugables</a>.</p>
-  </div>
-</section>
 
 <section class="nosotros" id="nosotros">
   <div class="envoltura grid">
     <div class="texto">
-      <span class="numero revela">05</span>
+      <span class="numero revela">04</span>
       <h2 class="revela" style="margin-bottom:34px">Hola, somos <em>Hárbol</em></h2>
       <p class="grande revela">Nacimos de la pasión por contar historias auténticas.</p>
       <p class="revela">Somos una productora especializada en contenido creativo para medios digitales, contenidos musicales y proyectos institucionales. Nuestro enfoque combina estrategia y arte para convertir ideas en experiencias visuales que conectan y generan impacto.</p>
@@ -360,7 +364,7 @@ h2 em{font-style:italic}
   <div class="envoltura">
     <div class="grid">
       <div>
-        <span class="numero">06</span>
+        <span class="numero">05</span>
         <h2>Hablemos de tu próxima <em>historia.</em></h2>
       </div>
       <div class="datos">
